@@ -9,7 +9,9 @@ Independent research group for reproducible verification of public scientific cl
 - **Evidence** — raw results, conditions and negative or inconclusive outcomes.
 - **Limits** — what a check does and does not establish.
 
-Our first case study is a small reproducibility audit of a public protein-structure prediction against a named experimental reference. It is a single known-good case, not a general validation of the prediction method.
+## First public audit
+
+[AlphaFold crambin model v6 vs PDB 1CNR](https://github.com/SG-Brotherhood-Labs/alphafold-crambin-audit) — a small reproducibility audit of one public protein-structure prediction against a sequence-matched experimental reference. It is a single known-good case, not a general validation of the prediction method.
 
 ## Contact
 
