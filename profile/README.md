@@ -9,9 +9,10 @@ Independent research group for reproducible verification of public scientific cl
 - **Evidence** — raw results, conditions and negative or inconclusive outcomes.
 - **Limits** — what a check does and does not establish.
 
-## First public audit
+## Public audits
 
-[AlphaFold crambin model v6 vs PDB 1CNR](https://github.com/SG-Brotherhood-Labs/alphafold-crambin-audit) — a small reproducibility audit of one public protein-structure prediction against a sequence-matched experimental reference. It is a single known-good case, not a general validation of the prediction method.
+- [AlphaFold crambin model v6 vs PDB 1CNR](https://github.com/SG-Brotherhood-Labs/alphafold-crambin-audit) — a small known-good reproducibility pilot against a sequence-matched experimental reference.
+- [MODNAP 2026: reproduction of two AlphaFold 3 failure-case RMSDs](https://github.com/SG-Brotherhood-Labs/modnap-2026-recheck) — exact PyMOL rerun of the published 6ZW3 and 3BSU values, with outlier-refinement, precision and source-consistency notes.
 
 ## Contact
 
