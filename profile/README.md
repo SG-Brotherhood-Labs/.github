@@ -14,6 +14,10 @@ Independent research group for reproducible verification of public scientific cl
 - [AlphaFold crambin model v6 vs PDB 1CNR](https://github.com/SG-Brotherhood-Labs/alphafold-crambin-audit) — a small known-good reproducibility pilot against a sequence-matched experimental reference.
 - [MODNAP 2026: reproduction of two AlphaFold 3 failure-case RMSDs](https://github.com/SG-Brotherhood-Labs/modnap-2026-recheck) — exact PyMOL rerun of the published 6ZW3 and 3BSU values, with outlier-refinement, precision and source-consistency notes.
 
+## Capability demonstrations
+
+- [Exact lookup, not similarity: a near-miss demonstration](https://github.com/SG-Brotherhood-Labs/exact-lookup-nearmiss) — a synthetic 1,000-record corpus: exact identity lookup returns no record for a one-character variant where a character-ngram similarity baseline returns a top-1, with contestable membership certificates and three rejected tamper tests.
+
 ## Contact
 
 Open an issue in this repository.
