@@ -15,6 +15,7 @@ Independent research group for reproducible verification of public scientific cl
 - [MODNAP 2026: reproduction of two AlphaFold 3 failure-case RMSDs](https://github.com/SG-Brotherhood-Labs/modnap-2026-recheck) — exact PyMOL rerun of the published 6ZW3 and 3BSU values, with outlier-refinement, precision and source-consistency notes.
 - [SkillsBench skill-lift reanalysis: recheck](https://github.com/SG-Brotherhood-Labs/skillsbench-lift-recheck) — full recheck of arXiv:2611.33943v3's 8,769-trial accounting: sample rebuilt from raw exports, permutation null, controlled grader checks, static-audit counts and gating/held-out reruns all reproduce; one stale pre-v3 timeout sentence (385/387 vs 419/421).
 - [Nature 2022 proteomics workbook: t-test and FDR recheck](https://github.com/SG-Brotherhood-Labs/nature-2022-proteomics-ttest-recheck) — re-derived from Supplementary Table 3: all 17,286 T.TEST formulas are type 1 (paired), no BH/FDR formula exists, and 16,759 cached P values equal the paired t-test, not the stated unpaired test.
+- [Nature 2022 social-competition ANOVA: F(1,24)=2.06 vs p=0.002](https://github.com/SG-Brotherhood-Labs/nature-2022-social-competition-fstat-recheck) — the printed F with df (1,24) gives an exact upper-tail P of 0.1641; P=0.002 would need F≈12.02.
 
 ## Capability demonstrations
 
