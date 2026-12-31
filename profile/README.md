@@ -13,6 +13,7 @@ Independent research group for reproducible verification of public scientific cl
 
 - [AlphaFold crambin model v6 vs PDB 1CNR](https://github.com/SG-Brotherhood-Labs/alphafold-crambin-audit) — a small known-good reproducibility pilot against a sequence-matched experimental reference.
 - [MODNAP 2026: reproduction of two AlphaFold 3 failure-case RMSDs](https://github.com/SG-Brotherhood-Labs/modnap-2026-recheck) — exact PyMOL rerun of the published 6ZW3 and 3BSU values, with outlier-refinement, precision and source-consistency notes.
+- [SkillsBench skill-lift reanalysis: arithmetic recheck](https://github.com/SG-Brotherhood-Labs/skillsbench-lift-recheck) — independent recompute of arXiv:2611.33943v3's 8,769-trial accounting: the headline numbers reproduce; one sentence quotes a pre-v3 timeout count (385/387; the v3 tables give 419/421).
 
 ## Capability demonstrations
 
@@ -22,4 +23,4 @@ Independent research group for reproducible verification of public scientific cl
 
 Open an issue in this repository.
 
-This organization is independent of AlphaFold, DeepMind, RCSB PDB, and the other public databases whose data we examine.
+This organization is independent of AlphaFold, DeepMind, RCSB PDB, the SkillsBench authors, and the other public databases whose data we examine.
