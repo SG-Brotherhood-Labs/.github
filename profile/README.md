@@ -17,6 +17,7 @@ Independent research group for reproducible verification of public scientific cl
 - [Nature 2022 proteomics workbook: t-test and FDR recheck](https://github.com/SG-Brotherhood-Labs/nature-2022-proteomics-ttest-recheck) — re-derived from Supplementary Table 3: all 17,286 T.TEST formulas are type 1 (paired), no BH/FDR formula exists, and 16,759 cached P values equal the paired t-test, not the stated unpaired test.
 - [Nature 2022 social-competition ANOVA: F(1,24)=2.06 vs p=0.002](https://github.com/SG-Brotherhood-Labs/nature-2022-social-competition-fstat-recheck) — the printed F with df (1,24) gives an exact upper-tail P of 0.1641; P=0.002 would need F≈12.02. Re-analysis of the released source data: no pair ids, so F(1,24) is not reconstructible; ordinary ANOVA F(1,682)=3.37, p=.067.
 - [Nature 2024 ecDNA Table S1: impossible 95% CI for KIRC](https://github.com/SG-Brotherhood-Labs/nature-2024-ecdna-ci-recheck) — 9/739 with 95% CI printed "5.6-2.3"; exact Clopper–Pearson is 0.56–2.30. The only Table S1 row whose CI excludes its own point estimate.
+- [Nature 2026 DUSTY emulator: global normalisation before the train/test split](https://github.com/SG-Brotherhood-Labs/nature-2026-common-envelope-emulator-leakage-recheck) — code-level recheck of the reported leakage: min/max over all grid rows at lines 229–230, random_split at 236; same order in the r1 script.
 
 ## Capability demonstrations
 
