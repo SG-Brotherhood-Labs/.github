@@ -18,6 +18,7 @@ Independent research group for reproducible verification of public scientific cl
 - [Nature 2022 social-competition ANOVA: F(1,24)=2.06 vs p=0.002](https://github.com/SG-Brotherhood-Labs/nature-2022-social-competition-fstat-recheck) — the printed F with df (1,24) gives an exact upper-tail P of 0.1641; P=0.002 would need F≈12.02. Re-analysis of the released source data: no pair ids, so F(1,24) is not reconstructible; ordinary ANOVA F(1,682)=3.37, p=.067.
 - [Nature 2024 ecDNA Table S1: impossible 95% CI for KIRC](https://github.com/SG-Brotherhood-Labs/nature-2024-ecdna-ci-recheck) — 9/739 with 95% CI printed "5.6-2.3"; exact Clopper–Pearson is 0.56–2.30. The only Table S1 row whose CI excludes its own point estimate.
 - [Nature 2026 DUSTY emulator: global normalisation before the train/test split](https://github.com/SG-Brotherhood-Labs/nature-2026-common-envelope-emulator-leakage-recheck) — code-level recheck of the reported leakage: min/max over all grid rows at lines 229–230, random_split at 236; same order in the r1 script.
+- [Nature 2023 cardiogenic-control F statistics: three inconsistent P values](https://github.com/SG-Brotherhood-Labs/nature-2023-cardiogenic-fstat-recheck) — F(2,24)=1.531 printed P=0.024 has exact P=0.2367; F(1,12)=5.69 with P=0.0035 has exact P=0.0344; F(1,12)=0.11 with P=0.91 has exact P=0.7459; the control row reproduces.
 
 ## Capability demonstrations
 
